@@ -1,6 +1,6 @@
 ## Hola Mundo
 
-El **Hola Mundo** es la función base de cualquier programa, esta consiste en lograr imprimir o mostrar la frase _Hola Mundo_. Para el caso de un archivo _DML_ se implementará en un _registro_, y se necesita saber que estos registros heredan dos funciones básicas, **Read & Write**.
+El **Hola Mundo** es la función base de cualquier programa, esta consiste en lograr imprimir o mostrar la frase _Hola Mundo_. Para el caso de un archivo _DML_ se implementará en un  [registro](https://github.com/ECCIUCRLQ/simics/wiki), y se necesita saber que estos registros heredan dos funciones básicas, **Read & Write**.
 
 Para el siguiente ejemplo, utilizaremos uno de los _registros_ por defecto que provee el archivo **sample-pci-device.dml**, específicamente en el _banco config_ y el _registro: device_id_, con la función _read_.
 
