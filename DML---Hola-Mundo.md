@@ -33,7 +33,7 @@ El proceso de compilación es simple, únicamente hay que ubicarse en la carpeta
 ---
 ## Ejecutar el programa
 
-En el momento en que se hayan realizado los cambios al código y la respectiva compilación, es cuando se puede probar ese _Hola Mundo_, para esto basta iniciar **Simics**, conectar el dispositivo y correrlo, al momento de la ejecucción cuando se vaya a leer el _registro_ que se haya utilizado para el Hola Mundo, se debe mostrar en consola las impresiones.
+En el momento en que se hayan realizado los cambios al código y la respectiva compilación, es cuando se puede probar ese _Hola Mundo_, para esto basta iniciar **Simics**, [conectar el dispositivo](https://github.com/ECCIUCRLQ/simics/wiki/Conectar-Dispositivo) y correrlo, al momento de la ejecucción cuando se vaya a leer el _registro_ que se haya utilizado para el Hola Mundo, se debe mostrar en consola las impresiones.
 
 Esto debe verse de la siguiente manera:
 
