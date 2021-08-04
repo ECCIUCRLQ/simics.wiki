@@ -8,7 +8,7 @@ Para conectar el dispositivo con la máquina de **Simics** basta seguir los sigu
 
 2. Cargar el módulo de componentes.
 
-`load-module sample-componenets`
+`load-module sample-components`
 
 3. Crear el dispositivo.
 
@@ -32,7 +32,7 @@ Estos pasos deben de verse de la siguiente manera:
 
 Una vez se haya conectado el device, se puede validar que dicha conexión se haya logrado de manera satisfactoria de las siguientes maneras:
 
-* Mapeando el _address config_
+* Mapeando el _address config_.
 
 `board.mb.sb.ext_conf.map`
 
@@ -44,4 +44,4 @@ Una vez se haya conectado el device, se puede validar que dicha conexión se hay
 ![CheckDeviceHW](https://github.com/ECCIUCRLQ/simics/blob/main/HolaMundo2.PNG)
 
 
-**Nota:** Para los ejemplos anteriores se utilizó el _target_ **firststeps.simics**.
+**Nota:** Para los ejemplos anteriores se utilizó el _target_ **firststeps.simics**, el módulo **sample-components** y el archivo **sample-pci-card**.
