@@ -14,7 +14,7 @@ En Linux, los drivers se montan como módulos kernel, por lo que se pueden conve
 
 En la siguiente imagen, es posible apreciar la estructura de un kernel Linux, cómo es el flujo de llamados entre usuario, kernel y distintos devices; así como el manejo de los recursos por parte del kernel.
 
-![](https://github.com/ECCIUCRLQ/simics/blob/main/linuxKernelDevices.png)
+![](https://github.com/ECCIUCRLQ/simics/blob/main/Qu%C3%A9%20es%20un%20driver/linuxKernelDevices.png)
 
 ## Otra Información:
 
