@@ -10,4 +10,4 @@ Permiten simular dentro de Simics distintos sistemas operativos y computadoras c
 
 Se encuentran dentro del workspace del proyecto, se debe acceder a la carpeta Targets y, dentro de ella se encontrarán los targets instalados, Por ejemplo se puede acceder a la carpeta QSP-x86, en la cuál hay diferentes opciones para arrancar una máquina virtualizada derivada de QSP-x86: máquinas sin unidad de DVD, con DVD, sin conexión de redes, etc. (ver la figura).
 
-<img src="https://github.com/ECCIUCRLQ/simics/blob/main/Targets.QSPx86.PNG" width="760" height="440">
+<img src="https://github.com/ECCIUCRLQ/simics/blob/main/Targets/Targets.QSP-x86.png" width="760" height="440">
