@@ -18,18 +18,24 @@ Ejecutar estos comandos cada vez que iniciamos Simics se puede convertir en una 
 # Creando un Script en Simics
 Se seguirán los siguientes pasos
 * Se creará un archivo con extensión .simics en este caso se le pondrá de nombre mi_primer_script.simics
+
 /*Imagen 1*/
 * Dentro del archivo escribimos los comandos que queremos que se ejecuten, en este caso los necesarios para conectar una sample-pci-card
+
 /*Imagen 2*/
 * Se debe sustituir el primer comando (el que ejecuta simics) ya que estos no son reconocidos por el script, se sustituye el `./simics` por `run-command-file` y el resto se coloca entre " "
+
 /*Imagen 3*/
 * ¡El script está listo para utilizarse! Para ejecutarlo corremos Simics y como argumento enviaremos nuestro script. Lo recomendado es que se encuentre en el workspace, sin embargo, si desea utilizar el script en otra ubicación debe especificar la ruta.
+
 /*Imagen 4*/
 * Se puede observar que únicamente ejecutando el script tenemos una pci-card conectada en nuestra consola de Simics, por lo tanto, el script automatizó la tarea.
+
 /*Imagen 5*/
 
 # Otro ejemplo de Script
 El siguiente script puede resultar útil para automatizar la tarea de subir el driver al linux de Simics.
+
 /*Imagen 6*/
 
 El comando $disk0_image = "qsp.craff" específica la imagen de linux que se utilizará en la simulación
