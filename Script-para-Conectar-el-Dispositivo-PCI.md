@@ -34,15 +34,4 @@ Se seguirán los siguientes pasos
 /*Imagen 5*/
 
 # Otro ejemplo de Script
-El siguiente script puede resultar útil para automatizar la tarea de subir el driver al linux de Simics.
-
-/*Imagen 6*/
-
-El comando $disk0_image = "qsp.craff" específica la imagen de linux que se utilizará en la simulación
-
-/*Imagen 7*/
-
-Este Script además de automatizar tareas dentro de la consola de Simics lo hace dentro del linux de Simics. Por ejemplo, este Script crea un directorio llamado demo dentro del linux de Simics (línea #30) y además mueve de nuestro Sistema a la simulación los archivos Makefile y my_driver.c que se encuentran en las carpetas /src/driver_src a la carpeta demo con el comando matic0.upload (Líneas 38 y 39).
-Finalmente, instala el driver en el linux virtualizado por Simics.
-
-Puede probar también estos comandos en la consola de Simics y su Linux y verá que tienen el mismo efecto que utilizarlos como Script.
+Un ejemplo de Script útil es el [Driver Steps](https://github.com/ECCIUCRLQ/simics/wiki/Explicacion-del-Driver-Steps-y-Craff), este Script utiliza tanto comandos en la consola de Simics como en la consola virtualizada de Linux y tiene como función enviar el driver creado en nuestro sistema al linux virtualizado de Simics. Para más información de este Script puede visitar la siguiente entrada: [Explicacion del Driver Steps y Craff](https://github.com/ECCIUCRLQ/simics/wiki/Explicacion-del-Driver-Steps-y-Craff)
