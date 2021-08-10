@@ -2,7 +2,9 @@ La base principal de la comunicación entre el dispositivo (en este caso el PCI)
 
    * Prevención de datos no deseados: Como anteriormente se mencionó el protocolo es muy similar a un switch y como tal se tiene que pensar en una forma 
      de manejar datos que no se desean.
+
 Ejemplo:
+
     switch(indicador) {
   	case x:
     	// código de caso x 
@@ -13,6 +15,7 @@ Ejemplo:
   	default:
     	// Maneja el resto de datos
     }   
+
 Como se muestra en el ejemplo anterior, el switch posee un caso default el cual maneja todos los datos que no sean de utilidad para el programa.
 
    * Manejo en orden de los datos y procesos: A la hora de recibir los datos no solo importa si el dato es válido, además importa el orden en el cual son 
