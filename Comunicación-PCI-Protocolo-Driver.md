@@ -47,6 +47,7 @@ Viendo la lista de operaciones se puede notar que la operación que define como 
     	// Maneja el resto de datos no deseados
     }
 Suponiendo que se elige la opción de retiro, viene otra consulta que corresponde al tipo de cuenta, la cual se puede representar como otro switch anidado.
+
     switch(Selección) {
   	case retiro:
     	// Continua con el proceso del retiro
