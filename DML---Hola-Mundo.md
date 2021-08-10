@@ -13,11 +13,11 @@ Para lograr el **Hola Mundo** basta con seguir los siguiente pasos:
 
 Al realizar los pasos, el registro debe verse de la siguiente manera:
 
-![HelloWorldRegister](https://github.com/ECCIUCRLQ/simics/blob/main/HolaMundo3.PNG)
+![HelloWorldRegister](https://github.com/ECCIUCRLQ/simics/blob/main/img/Hola_Mundo/HolaMundo3.PNG)
 
 Y el _banco_ de esta manera:
 
-![HelloWorldBank](https://github.com/ECCIUCRLQ/simics/blob/main/HolaMundo1.PNG)
+![HelloWorldBank](https://github.com/ECCIUCRLQ/simics/blob/main/img/Hola_Mundo/HolaMundo1.PNG)
 
 
 ---
@@ -27,7 +27,7 @@ Una vez se haya realizado los cambios al código del _DML_, se necesita realizar
 
 El proceso de compilación es simple, únicamente hay que ubicarse en la carpeta raíz del proyecto y llamar la función **make** del Makefile ahí presente. Una vez realizado dicho proceso, se debe ver de la siguiente manera: 
 
-![HelloWorldCompilation](https://github.com/ECCIUCRLQ/simics/blob/main/HolaMundoCompilacion.PNG)
+![HelloWorldCompilation](https://github.com/ECCIUCRLQ/simics/blob/main/img/Hola_Mundo/HolaMundoCompilacion.PNG)
 
 
 ---
@@ -37,6 +37,6 @@ En el momento en que se hayan realizado los cambios al código y la respectiva c
 
 Esto debe verse de la siguiente manera:
 
-![HelloWorldPrint](https://github.com/ECCIUCRLQ/simics/blob/main/HolaMundo2.PNG)
+![HelloWorldPrint](https://github.com/ECCIUCRLQ/simics/blob/main/img/Hola_Mundo/HolaMundo2.PNG)
 
 Ya con esto se sabe con certeza que el **Hola Mundo** se realizó correctamente.
