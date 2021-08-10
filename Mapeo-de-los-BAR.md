@@ -70,8 +70,12 @@ Finalmente se mapean los bar utilizando la instrucción `pci_ioremap_bar`
 
 El retorno de esta función se le asigna a las variables creadas en la estructura anteriormente. Se deben agregar dos argumentos, el primero será el dispositivo pci creado y el segundo el número de BAR que se está mapeando.
 
-/*Imagen 9*/
+/*Imagen 10 */
 
 ¡Ya se han mapeado los BAR! Ahora puede utilizar el valor dentro de las variables bar#_base_addr para referirse a la primera posición del banco al que está asociado el BAR, utilice offsets para recorrer todo el banco. Por ejemplo, para referirnos a la primera posición del banco asociado al BAR4 se utilizará la variable llamada `pci_device.bar4_base_addr`. Recuerde que el `pci_device.` es porque la variable se encuentra dentro de la estructura llamada `pci_device`.
 
 Si desea conocer más del mapeo de BAR en el driver, puede observar el ejemplo brindado por Simics en el Simics training o visitar el blog de [Oleg Kutkov](https://olegkutkov.me/author/oleg_kutkov/) en el que realiza un ejemplo básico de driver PCI en Linux y mapea algunos BAR en el siguiente enlace: [https://olegkutkov.me/2021/01/07/writing-a-pci-device-driver-for-linux/](https://olegkutkov.me/2021/01/07/writing-a-pci-device-driver-for-linux/)
+
+
+# Referencias
+Kutkov, O. (7 de enero de 2021). Writing a PCI device driver for Linux. _Oleg Kutkov personal blog_. Recuperado de: [https://olegkutkov.me/2021/01/07/writing-a-pci-device-driver-for-linux/](https://olegkutkov.me/2021/01/07/writing-a-pci-device-driver-for-linux/)
