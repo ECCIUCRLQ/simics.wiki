@@ -24,7 +24,7 @@ Para conectar el dispositivo con la máquina de **Simics** basta seguir los sigu
 
 Estos pasos deben de verse de la siguiente manera:
 
-![ConnectDevice](https://github.com/ECCIUCRLQ/simics/blob/main/img/Conectar_Device/ConectarDevice.png)
+![ConnectDevice](https://github.com/ECCIUCRLQ/simics/blob/main/Conectar_Device/ConectarDevice.png)
 
 
 ---
@@ -36,12 +36,12 @@ Una vez se haya conectado el device, se puede validar que dicha conexión se hay
 
 `board.mb.sb.ext_conf.map`
 
-![CheckDevice](https://github.com/ECCIUCRLQ/simics/blob/main/img/Conectar_Device/ConectarDevice.png)
+![CheckDevice](https://github.com/ECCIUCRLQ/simics/blob/main/Conectar_Device/RevisarConexion.png)
 
 
 * Creando un [Hola Mundo](https://github.com/ECCIUCRLQ/simics/wiki/DML---Hola-Mundo).
 
-![CheckDeviceHW](https://github.com/ECCIUCRLQ/simics/blob/main/img/Conectar_Device/RevisarConexion.png)
+![CheckDeviceHW](https://github.com/ECCIUCRLQ/simics/blob/main/Hola_Mundo/HolaMundo2.PNG)
 
 
 **Nota:** Para los ejemplos anteriores se utilizó el [target](https://github.com/ECCIUCRLQ/simics/wiki/Targets) **firststeps.simics**, el módulo **sample-components** y el archivo **sample-pci-card**.
