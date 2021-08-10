@@ -15,6 +15,8 @@ Simics tiene su propia forma de ejecutar Scripts que automatizan tareas, por eje
 
 Ejecutar estos comandos cada vez que iniciamos Simics se puede convertir en una tarea tediosa, por lo que se creará un Script para automatizarlos.
 
+Si desea entender mejor la función de estos comandos puede visitar la siguiente entrada: [Conectar Dispositivo](https://github.com/ECCIUCRLQ/simics/wiki/Conectar-Dispositivo)
+
 # Creando un Script en Simics
 Se seguirán los siguientes pasos
 * Se creará un archivo con extensión .simics en este caso se le pondrá de nombre mi_primer_script.simics
