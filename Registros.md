@@ -14,3 +14,5 @@ Se entiende como una abstracción utilizada para agrupar registros y hacer que e
 Los bancos implementan las interfaces register_view y register_view_read_only que permiten acceso indexado a registros. Es posible definir matrices de bancos para modelar una fila de similares pero externamente serían diferentes bancos mapeados, los elementos de estas matrices normalmente se mapean en la memoria de Simics y los espacios por sus nombres (puertos) e índices. La clase de banco es una subclase de grupo y solo puede aparecer como parte de un dispositivo. Por ejemplo:
 
 ![](https://github.com/ECCIUCRLQ/simics/blob/main/Captura%20de%20pantalla%202021-07-27%20182130.png)
+
+Hecho por Jorim Wilson.
