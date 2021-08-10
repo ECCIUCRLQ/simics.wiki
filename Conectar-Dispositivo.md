@@ -36,7 +36,7 @@ Una vez se haya conectado el device, se puede validar que dicha conexión se hay
 
 `board.mb.sb.ext_conf.map`
 
-![CheckDevice](https://github.com/ECCIUCRLQ/simics/blob/main/RevisarConexion.png)
+![CheckDevice](https://github.com/ECCIUCRLQ/simics/blob/main/img/Conectar_Device/ConectarDevice.png)
 
 
 * Creando un [Hola Mundo](https://github.com/ECCIUCRLQ/simics/wiki/DML---Hola-Mundo).
@@ -44,4 +44,4 @@ Una vez se haya conectado el device, se puede validar que dicha conexión se hay
 ![CheckDeviceHW](https://github.com/ECCIUCRLQ/simics/blob/main/img/Conectar_Device/RevisarConexion.png)
 
 
-**Nota:** Para los ejemplos anteriores se utilizó el _target_ **firststeps.simics**, el módulo **sample-components** y el archivo **sample-pci-card**.
+**Nota:** Para los ejemplos anteriores se utilizó el [target](https://github.com/ECCIUCRLQ/simics/wiki/Targets) **firststeps.simics**, el módulo **sample-components** y el archivo **sample-pci-card**.
